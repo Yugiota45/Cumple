@@ -66,4 +66,4 @@ client.on('messageCreate', message => {
   message.reply(`Cumple registrado 🎂 (${fecha})`);
 });
 
-client.login('MTQ4NjA2NzYxNDI3MzkwMDY0Ng.G9kU5Y.4aSQ4mdCRLFAB-uKmUCA7OoVHJQEZBu361ldEg');
+client.login('process.env.TOKEN');
